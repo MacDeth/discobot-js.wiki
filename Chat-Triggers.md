@@ -73,3 +73,6 @@ Discobot, like many others, just _love_ some good shit. He'll let you know.
 
 `guarantee`  
 Discobot sure does love guarantees. He'll reply accordingly, I guarantee it.
+
+`/tableflip`
+Discobot loves memes, obviously. He gives you his best table flip he can.
